@@ -1,0 +1,170 @@
+/* ==============================
+   Beauty Product Store Styling
+   ============================== */
+
+body {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+  background-color: #fff7fb;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* Store Title */
+h1 {
+  text-align: center;
+  color: #d63384;
+  font-size: 35px;
+  margin-bottom: 30px;
+}
+
+/* Main layout */
+main {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Product and cart sections */
+section {
+  flex: 1;
+  min-width: 300px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+h2 {
+  color: #c2185b;
+  border-bottom: 2px solid #ffd1e6;
+  padding-bottom: 8px;
+}
+
+
+/* ==============================
+   Product Cards
+   ============================== */
+
+#product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+
+.card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #f5d6e3;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+/* Card hover effect */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(214, 51, 132, 0.15);
+}
+
+
+/* Product image */
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+
+/* Product name */
+.card h3 {
+  color: #444;
+  margin: 10px 0;
+}
+
+
+/* Price */
+.price {
+  color: #d63384;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
+/* Button */
+.card button {
+  background-color: #ff85b3;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  margin-top: 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+
+/* Button hover */
+.card button:hover {
+  background-color: #d63384;
+}
+
+
+/* ==============================
+   Cart Styling
+   ============================== */
+
+#cart {
+  padding-left: 20px;
+}
+
+
+#cart li {
+  background: #fff0f6;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+}
+
+
+#total {
+  margin-top: 20px;
+  color: #d63384;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
+/* Empty cart message */
+#cart li:first-child {
+  text-align: center;
+}
+#cart li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #fff0f6;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+#cart li img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+#cart li p {
+    margin: 5px 0;
+    color: #d63384;
+    font-weight: bold;
+}
